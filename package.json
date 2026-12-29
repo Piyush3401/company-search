@@ -1,0 +1,13 @@
+{
+  "name": "company-search",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Search 600 companies by name, old name or company number, spelling mistakes included.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test",
+    "measure": "node tests/measure.js"
+  },
+  "engines": { "node": ">=20" }
+}

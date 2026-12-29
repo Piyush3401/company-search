@@ -1,0 +1,5 @@
+node_modules/
+.claude/
+.DS_Store
+# Phone screenshots of the task page
+WhatsApp Image*
